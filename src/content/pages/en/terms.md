@@ -6,7 +6,7 @@ lang: en
 path: /en/terms/
 route: terms
 lead: By using Money Agenda you accept the terms below.
-updated: "Last updated: 15 September 2026"
+updated: "Last updated: 30 December 2026"
 ---
 
 > **Money Agenda does not give investment advice.** All calculations, estimates and
@@ -40,15 +40,22 @@ version shows an ad strip at the bottom of the screen.
 
 **Money Agenda Pro** removes that strip. Monthly, 6-month and yearly subscriptions are
 offered alongside a one-time lifetime package. Current prices appear on the purchase
-screen in the app, in the currency and with the tax Google Play shows you.
+screen in the app, in the currency and with the tax the store (Google Play or the App Store) shows you.
 
 **Subscriptions renew automatically at the end of each period unless you cancel.**
-Cancellation is done from the subscriptions section of your Google Play account.
+Cancellation is done in the store you bought from: the subscriptions section of your Google Play
+account on Android, or **Settings - your name - Subscriptions** on iPhone. On iPhone, cancel at
+least 24 hours before the period ends to avoid renewal.
 Cancellation takes effect at the end of the current period - you keep access for the
 remaining time.
 
-Payments and refunds are handled by Google Play; your payment details are never passed to
-the app. Refund requests are subject to Google Play's refund policy.
+Payments and refunds are handled by the store you bought from; your payment details are never
+passed to the app. Refund requests are subject to that store's refund policy. On iPhone,
+[Apple's standard licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+also applies.
+
+Pro bought on Google Play does not carry over to iPhone, and Pro bought on the App Store does not
+carry over to Android.
 
 The lifetime package is a one-time purchase valid for as long as the app remains
 published; it is not a subscription and does not renew.

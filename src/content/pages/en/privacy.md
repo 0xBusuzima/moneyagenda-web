@@ -5,12 +5,12 @@ description: What Money Agenda processes, where it is stored and who it is share
 lang: en
 path: /en/privacy/
 route: privacy
-lead: Money Agenda (com.moneyagenda.app) is an Android app for personal finance and obligation tracking. This policy explains what data the app processes.
-updated: "Last updated: 15 September 2026"
+lead: Money Agenda (com.moneyagenda.app) is an Android and iPhone app for personal finance and obligation tracking. This policy explains what data the app processes.
+updated: "Last updated: 30 December 2026"
 ---
 
 > **In short:** Your records are kept only on your phone by default. If you do not sign
-> in with Google, no financial data leaves your device. The free version shows ads; the
+> in for cloud backup, no financial data leaves your device. The free version shows ads; the
 > ad network does not see your financial records.
 
 ## Data collected
@@ -18,9 +18,12 @@ updated: "Last updated: 15 September 2026"
 **Without signing in:** Nothing is collected. All records stay in the local database on
 your phone.
 
-**If you sign in with Google** (optional), the following are processed for cloud backup:
+**If you sign in with Google, or with Apple on iPhone** (optional), the following are processed
+for cloud backup:
 
-- **Account identifier:** your Google account email address and user id (uid)
+- **Account details:** the name and email address of the account you sign in with, and a user id
+  (uid) assigned by the app. If you choose to hide your email with Sign in with Apple, we only
+  receive the relay address Apple creates.
 - **Your in-app records:** transactions, accounts, cards, instalments, loans,
   subscriptions, budgets and categories
 
@@ -46,10 +49,11 @@ prevent access to another user's data.
 The free version of the app shows an ad strip at the bottom of the screen. Ads are served
 by Google AdMob, which may process:
 
-- Advertising identifier (Android Advertising ID) and approximate location
-  (country/city level from the IP address)
+- Advertising identifier (Advertising ID on Android; IDFA on iPhone if you allow it) and
+  approximate location (country/city level from the IP address)
 - Device and app information: device model, OS version, app version
 - Ad interaction: whether the ad was shown and whether it was tapped
+- Performance and error information of the ad component itself
 
 Google processes this data under its own responsibility. **None of your financial records
 are sent to AdMob** - the ad strip does not see the app's content.
@@ -58,14 +62,18 @@ Users in the European Economic Area and the United Kingdom are shown a consent s
 before ads appear; without consent, no personalised ads are shown. You can change your
 consent choice later from within the app.
 
+On iPhone, Apple's tracking permission prompt is also shown. **If you do not allow it, the app
+cannot access your advertising identifier**; the ad strip still appears. You can change your
+choice in the iPhone's **Settings - Privacy & Security - Tracking**.
+
 To remove ads entirely you can buy **Money Agenda Pro** in the app (monthly, 6-month or
 yearly subscription, or a one-time lifetime package). With Pro no ad request is made at
-all. Purchases go through Google Play; your payment details are never passed to the app,
+all. Purchases go through Google Play on Android and the App Store on iPhone; your payment details are never passed to the app,
 which only learns whether the entitlement exists.
 
 ## Crash reporting
 
-If the app closes unexpectedly, **Firebase Crashlytics** (Google) sends a crash report so
+If the Android app closes unexpectedly, **Firebase Crashlytics** (Google) sends a crash report so
 the fault can be found and fixed. The report contains:
 
 - Where in the code the fault occurred (the stack trace) and the app version
@@ -82,11 +90,15 @@ The app does **not** send its own logs, your account details or the screens you 
 to Crashlytics — only the crash itself. Crash reports are sent only from the version
 installed from the store.
 
+The iPhone app does not include Crashlytics.
+
 ## Permissions
 
 - **Notifications:** for payment day reminders
-- **Exact alarm:** so the reminder fires at the right time
-- **Internet:** only for cloud backup and exchange rate data
+- **Exact alarm (Android):** so the reminder fires at the right time
+- **Face ID (iPhone):** to unlock the app; your face data stays with Apple and never reaches the app
+- **Tracking (iPhone):** only for the ad strip, as described above
+- **Internet:** for cloud backup, exchange rate data and the ad strip in the free version
 
 The app does not request SMS read permission and does not connect to your banking apps.
 
@@ -97,8 +109,8 @@ Your cloud backup is kept until you delete it. Deletion can be done in two ways:
 - In the app: **Settings - Account and cloud backup - Delete my account**
 - Through the [account deletion page](/en/delete-account/)
 
-When the account is deleted, your cloud records are removed; local records on your phone
-remain.
+When the account is deleted, your cloud records are removed and, if you signed in with
+Apple, the permission Apple granted is revoked. Local records on your phone remain.
 
 ## Children's privacy
 

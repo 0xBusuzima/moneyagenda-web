@@ -14,21 +14,23 @@ lead: You can delete your Money Agenda account and your cloud data whenever you 
 2. Go to **Settings - Account and cloud backup**
 3. Tap **Delete my account** and confirm
 
-This happens immediately; you do not need to send a separate request.
+If you signed in with Apple, the Apple prompt opens once more before deletion. This happens
+immediately; you do not need to send a separate request.
 
 ## By email
 
 If you cannot reach the app, send an email titled "Account deletion request" **from the
-Google email address belonging to the account** to
+email address belonging to the account** (Google or Apple) to
 [yzcdev@gmail.com](mailto:yzcdev@gmail.com). Requests are handled within 30 days at the
 latest, usually within a few working days. For verification, the request must come from
-the account's own email address.
+the account's own email address. If you hid your email when signing in with Apple, say so; we
+will ask you for more information to find the account.
 
 ## What is deleted
 
 | Deleted | Not deleted |
 |---|---|
-| Your Google account link | Local records on your phone |
+| Your Google or Apple account link | Local records on your phone |
 | All records stored in the cloud: transactions, accounts, cards, instalments, loans, subscriptions, budgets | These stay on your device |
 
 To remove local records as well, uninstall the app from your phone.

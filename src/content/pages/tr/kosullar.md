@@ -6,7 +6,7 @@ lang: tr
 path: /kosullar/
 route: terms
 lead: Money Agenda uygulamasını kullanarak aşağıdaki koşulları kabul etmiş olursunuz.
-updated: "Son güncelleme: 15 Eylül 2026"
+updated: "Son güncelleme: 30 Aralık 2026"
 ---
 
 > **Money Agenda yatırım tavsiyesi vermez.** Uygulamadaki tüm hesaplar, tahminler ve
@@ -40,16 +40,22 @@ yapılacağını garanti etmez.
 
 **Money Agenda Pro**, bu reklam şeridini kaldırır. Aylık, 6 aylık ve yıllık abonelik ile
 tek seferlik ömür boyu paket seçenekleri vardır. Güncel fiyatlar uygulama içindeki satın
-alma ekranında, Google Play'in size gösterdiği para birimi ve vergiyle görünür.
+alma ekranında, mağazanın (Google Play ya da App Store) size gösterdiği para birimi ve vergiyle görünür.
 
 **Abonelikler siz iptal etmedikçe her dönem sonunda kendiliğinden yenilenir.** İptal,
-Google Play hesabınızın abonelikler bölümünden yapılır; uygulama içindeki "Aboneliği
+satın aldığınız mağazadan yapılır: Android'de Google Play hesabınızın abonelikler bölümü,
+iPhone'da **Ayarlar → adınız → Abonelikler**. iPhone'da aboneliğin yenilenmemesi için dönem
+bitmeden en az 24 saat önce iptal etmeniz gerekir; uygulama içindeki "Aboneliği
 yönet" bağlantısı sizi doğrudan oraya götürür. İptal, içinde bulunduğunuz dönemin sonunda
 geçerli olur — kalan süreyi kullanmaya devam edersiniz.
 
-Ödeme ve iade işlemleri Google Play üzerinden yürütülür; ödeme bilgileriniz uygulamaya
-iletilmez. İade talepleri Google Play'in iade politikasına tabidir ve Google Play
-üzerinden yapılır.
+Ödeme ve iade işlemleri satın aldığınız mağaza üzerinden yürütülür; ödeme bilgileriniz
+uygulamaya iletilmez. İade talepleri o mağazanın (Google Play ya da App Store) iade
+politikasına tabidir ve o mağazaya yapılır. iPhone uygulamasında ayrıca
+[Apple'ın standart lisans sözleşmesi](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+geçerlidir.
+
+Google Play'den alınan Pro iPhone'da, App Store'dan alınan Pro Android'de geçerli değildir.
 
 Ömür boyu paket tek seferlik bir satın almadır ve uygulamanın yayında kaldığı süre
 boyunca geçerlidir; abonelik değildir, yenilenmez.

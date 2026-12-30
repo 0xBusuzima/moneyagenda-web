@@ -5,12 +5,12 @@ description: Money Agenda hangi verileri işler, nerede saklar, kiminle paylaş�
 lang: tr
 path: /gizlilik/
 route: privacy
-lead: Money Agenda (com.moneyagenda.app) kişisel finans ve yükümlülük takibi için tasarlanmış bir Android uygulamasıdır. Bu politika, uygulamanın hangi verileri işlediğini açıklar.
-updated: "Son güncelleme: 15 Eylül 2026"
+lead: Money Agenda (com.moneyagenda.app) kişisel finans ve yükümlülük takibi için tasarlanmış bir Android ve iPhone uygulamasıdır. Bu politika, uygulamanın hangi verileri işlediğini açıklar.
+updated: "Son güncelleme: 30 Aralık 2026"
 ---
 
-> **Özet:** Kayıtlarınız varsayılan olarak yalnızca telefonunuzda tutulur. Google ile
-> giriş yapmazsanız cihazınızdan hiçbir finansal veri çıkmaz. Ücretsiz sürümde reklam
+> **Özet:** Kayıtlarınız varsayılan olarak yalnızca telefonunuzda tutulur. Bulut yedeği
+> için giriş yapmazsanız cihazınızdan hiçbir finansal veri çıkmaz. Ücretsiz sürümde reklam
 > gösterilir; reklam ağı finansal kayıtlarınızı görmez.
 
 ## Toplanan veriler
@@ -18,9 +18,12 @@ updated: "Son güncelleme: 15 Eylül 2026"
 **Giriş yapılmazsa:** Hiçbir veri toplanmaz. Tüm kayıtlar telefonunuzdaki yerel
 veritabanında kalır.
 
-**Google ile giriş yapılırsa** (isteğe bağlı), bulut yedeği için şunlar işlenir:
+**Google ile ya da iPhone'da Apple ile giriş yapılırsa** (isteğe bağlı), bulut yedeği için
+şunlar işlenir:
 
-- **Hesap tanımlayıcısı:** Google hesabınızın e-posta adresi ve kullanıcı kimliği (uid)
+- **Hesap bilgisi:** giriş yaptığınız hesabın adı ve e-posta adresi ile uygulamanın verdiği
+  kullanıcı kimliği (uid). Apple ile girişte e-postanızı gizlemeyi seçerseniz bize yalnızca
+  Apple'ın ürettiği yönlendirme adresi gelir.
 - **Uygulama içi kayıtlarınız:** işlemler, hesaplar, kartlar, taksitler, krediler,
   abonelikler, bütçeler ve kategoriler
 
@@ -46,10 +49,11 @@ sınırlıdır; güvenlik kuralları başka bir kullanıcının verisine erişim
 Uygulamanın ücretsiz sürümünde ekranın alt kısmında bir reklam şeridi gösterilir.
 Reklamlar Google AdMob tarafından sunulur ve AdMob bu iş için şu verileri işleyebilir:
 
-- Reklam kimliği (Android Advertising ID) ve yaklaşık konum (IP adresinden ülke/şehir
-  düzeyinde)
+- Reklam kimliği (Android'de Advertising ID, iPhone'da izin verirseniz IDFA) ve yaklaşık konum
+  (IP adresinden ülke/şehir düzeyinde)
 - Cihaz ve uygulama bilgisi: cihaz modeli, işletim sistemi sürümü, uygulama sürümü
 - Reklam etkileşimi: reklamın gösterilip gösterilmediği, tıklanıp tıklanmadığı
+- Reklam bileşeninin kendi performans ve hata bilgisi
 
 Bu verileri Google kendi sorumluluğunda işler. **Uygulama içindeki hiçbir finansal
 kaydınız AdMob'a gönderilmez** — reklam şeridi uygulamanın içeriğini görmez.
@@ -58,14 +62,18 @@ Avrupa Ekonomik Alanı ve Birleşik Krallık kullanıcılarına, reklam gösteri
 rıza ekranı sunulur; rıza verilmezse kişiselleştirilmiş reklam gösterilmez. Rıza
 tercihinizi daha sonra uygulama üzerinden değiştirebilirsiniz.
 
+iPhone'da ayrıca Apple'ın izleme izni penceresi çıkar. **İzin vermezseniz uygulama reklam
+kimliğinize erişemez**; reklam şeridi yine görünür. Kararınızı iPhone'un **Ayarlar → Gizlilik ve
+Güvenlik → İzleme** bölümünden değiştirebilirsiniz.
+
 Reklamları tamamen kaldırmak isterseniz uygulama içinden **Money Agenda Pro** satın
 alabilirsiniz (aylık, 6 aylık, yıllık abonelik veya tek seferlik ömür boyu paket). Pro'da
-reklam isteği hiç yapılmaz. Satın alma işlemi Google Play üzerinden yürütülür; ödeme
-bilgileriniz uygulamaya iletilmez, uygulama yalnızca hakkın olup olmadığını öğrenir.
+reklam isteği hiç yapılmaz. Satın alma işlemi Android'de Google Play, iPhone'da
+App Store üzerinden yürütülür; ödeme bilgileriniz uygulamaya iletilmez, uygulama yalnızca hakkın olup olmadığını öğrenir.
 
 ## Çökme raporlama
 
-Uygulama beklenmedik şekilde kapanırsa, hatayı bulup düzeltebilmek için **Firebase
+Android uygulaması beklenmedik şekilde kapanırsa, hatayı bulup düzeltebilmek için **Firebase
 Crashlytics** (Google) bir çökme raporu gönderir. Rapor şunları içerir:
 
 - Hatanın kod içinde nerede oluştuğu (yığın izi) ve uygulama sürümü
@@ -81,11 +89,15 @@ Uygulama Crashlytics'e **kendi kayıtlarını, hesap bilgilerinizi ya da hangi e
 gezdiğinizi göndermez** — yalnızca çökmenin kendisi gider. Çökme raporları yalnızca
 mağazadan kurulan sürümden gönderilir.
 
+iPhone uygulamasında Crashlytics yoktur.
+
 ## İzinler
 
 - **Bildirimler:** ödeme günü hatırlatmaları için
-- **Tam zamanlı alarm:** hatırlatmanın doğru saatte çıkması için
-- **İnternet:** yalnızca bulut yedeği ve döviz kuru bilgisi için
+- **Tam zamanlı alarm (Android):** hatırlatmanın doğru saatte çıkması için
+- **Face ID (iPhone):** uygulama kilidini açmak için; yüz bilgisi Apple'da kalır, uygulamaya gelmez
+- **İzleme (iPhone):** yalnızca reklam şeridi için, yukarıda anlatıldığı gibi
+- **İnternet:** bulut yedeği, döviz kuru bilgisi ve ücretsiz sürümdeki reklam şeridi için
 
 Uygulama SMS okuma izni istemez ve bankacılık uygulamalarınıza bağlanmaz.
 
@@ -96,7 +108,8 @@ Bulut yedeğiniz, siz silene kadar saklanır. Silme iki yolla yapılabilir:
 - Uygulama içinde: **Ayarlar → Hesap ve bulut yedeği → Hesabımı sil**
 - [Hesap silme sayfası](/hesap-silme/) üzerinden talep
 
-Hesap silindiğinde buluttaki kayıtlarınız kaldırılır; telefonunuzdaki yerel kayıtlarınız
+Hesap silindiğinde buluttaki kayıtlarınız kaldırılır, Apple ile giriş yaptıysanız Apple'ın
+verdiği yetki de iptal edilir; telefonunuzdaki yerel kayıtlarınız
 durmaya devam eder.
 
 ## Çocukların gizliliği
